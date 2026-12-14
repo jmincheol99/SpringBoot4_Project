@@ -25,7 +25,7 @@ public class MyRunner implements ApplicationRunner {
     int mybootAge;
 
     @Autowired
-    Environment environment;
+    Environment environment;    //Environment 자체로 환경변수를 가져옴
 
     @Autowired
     MyBootProperties properties;

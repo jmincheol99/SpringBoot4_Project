@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="MySpringBootProject4Application" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.inspirecamp7.myspringbootproject4.MySpringBootProject4Application" />
+    <module name="MySpringBootProject4" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
