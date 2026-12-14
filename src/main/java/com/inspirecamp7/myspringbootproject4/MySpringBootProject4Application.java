@@ -6,7 +6,7 @@ import org.springframework.boot.WebApplicationType;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.context.annotation.Bean;
 
-//@Configuration + @ComponentScan + @EnableAutoConfiguration
+//@SpringBootApplication = @Configuration + @ComponentScan + @EnableAutoConfiguration
 @SpringBootApplication
 public class MySpringBootProject4Application {
 
